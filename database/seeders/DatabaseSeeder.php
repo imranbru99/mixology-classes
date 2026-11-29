@@ -249,5 +249,7 @@ Staff: check-in and kit prep."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
